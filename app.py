@@ -479,7 +479,7 @@ Built with Python, XGBoost, CatBoost and Streamlit; AI helped me build and edit 
 st.markdown(f"""
 <div class='cta'>
 <b>Looking at a player right now?</b> Send me the name and the league in two lines. A
-<a href='{SITE}'>Second opinion</a> (€200) gives you the price, the role he actually plays, how his league move has
+<a href='{SITE}'>Second opinion</a> gives you the price, the role he actually plays, how his league move has
 gone for others, the video checks to run and a sign / monitor / pass verdict, with the limits stated.
 <br><br>Not buying yet? <a href='{NEWSLETTER}'>The Cutback</a> publishes this kind of work in full, misses included.
 </div>
