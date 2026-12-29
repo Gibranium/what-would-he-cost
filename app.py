@@ -130,14 +130,14 @@ with tab_price:
         leagues = f1.multiselect("League", sorted(players["league"].unique()))
         roles = f2.multiselect("Role", ROLES)
         f3, f4 = st.columns(2)
-        ages = f3.slider("Age", 18, 40, (18, 40))
+        ages = f3.slider("Age (40 = 40 and over)", 18, 40, (18, 40))
         mins = f4.slider("Minutes this season, at least", 0, 2500, 0, step=100)
     v = players[players["minutes"] >= mins]
     if leagues:
         v = v[v["league"].isin(leagues)]
     if roles:
         v = v[v["role"].isin(roles)]
-    v = v[v["age"].between(*ages)]
+    v = v[v["age"].between(ages[0], ages[1] if ages[1] < 40 else 99)]      # 40 = 40 and over
     if q:
         ql = q.strip().lower()
         v = v[v["player"].str.lower().str.contains(ql, regex=False) | v["team"].str.lower().str.contains(ql, regex=False)]
