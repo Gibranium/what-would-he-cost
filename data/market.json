@@ -2,11 +2,11 @@
  "moves": 3235,
  "trained_until": "2026-09-10",
  "priced_on": "2026-12-25",
- "players": 7896,
+ "players": 7880,
  "leagues": 17,
  "contract_read": 48,
- "few": 1167,
- "unknown": 179,
+ "few": 1165,
+ "unknown": 177,
  "checks": {
   "rows": 1687,
   "pooled": [

@@ -163,7 +163,6 @@ Jamal Musiala,Bayern,Bundesliga,Striker,23.8,271,46.39,23.67,86.37,33.35,68.27,2
 Nico Schlotterbeck,Borussia Dortmund,Bundesliga,Centre-back,27.1,1533,46.28,23.62,86.16,33.27,68.11,2031,0,0
 Mamadou Sarr,Real Sociedad,La Liga,Centre-back,21.3,1495,46.22,23.59,86.04,33.23,68.01,2033,0,0
 Bazoumana Touré,Newcastle,Premier League,Attacking mid / winger,20.8,236,46.11,23.53,85.84,33.15,67.85,2031,1,0
-Max Dowman,Arsenal,Premier League,Attacking mid / winger,17.0,317,46.1,23.11,91.83,34.31,68.64,,0,0
 Geovany Quenda,Chelsea,Premier League,Attacking mid / winger,19.7,166,46.1,23.53,85.83,33.15,67.85,2034,1,0
 Ousmane Diomande,Nottingham Forest,Premier League,Centre-back,23.1,840,46.04,23.49,85.59,33.1,67.64,2030,0,0
 Xavi Espart,Barcelona,La Liga,Full-back / wing-back,19.6,811,45.99,23.47,85.63,33.07,67.69,2028,0,0
@@ -329,7 +328,6 @@ Sepp van den Berg,Brentford,Premier League,Centre-back,25.0,940,33.28,16.61,62.2
 Samuel Lino,Flamengo,Brasileirão,Attacking mid / winger,27.0,2799,33.21,16.57,62.16,23.61,49.14,2029,0,0
 Brajan Gruda,RBL,Bundesliga,Attacking mid / winger,22.6,1276,33.06,15.57,65.88,23.93,49.48,,0,0
 Jhon Durán,Benfica,Liga Portugal,Striker,23.0,423,32.92,15.4,65.59,23.83,49.26,,0,0
-Mezian Mesloub,Lens,Ligue 1,Attacking mid / winger,17.1,522,32.89,15.39,65.54,23.81,49.22,,0,0
 Yann Bisseck,Inter,Serie A,Centre-back,26.1,1416,32.85,16.38,61.48,23.35,48.59,2029,0,0
 Scott McTominay,Napoli,Serie A,Central midfielder,30.0,1595,32.82,16.37,61.43,23.33,48.56,2028,0,0
 Diogo Costa,Porto,Liga Portugal,Goalkeeper,27.3,1971,32.75,16.33,61.3,23.29,48.46,2030,0,0
@@ -477,7 +475,6 @@ Ashley Phillips,Middlesbrough,Championship,Centre-back,21.5,1550,25.25,12.6,47.2
 Quinten Timber,Crystal Palace,Premier League,Central midfielder,25.5,1243,25.23,12.33,47.28,17.79,37.51,2031,0,0
 Justin Kluivert,Bournemouth,Premier League,Striker,27.6,1344,25.21,11.53,50.62,17.88,37.81,,0,0
 Joshua Zirkzee,Man Utd,Premier League,Striker,25.6,653,25.04,12.1,47.42,17.62,37.46,2029,0,0
-Cavan Sullivan,Philadelphia,MLS,Attacking mid / winger,17.2,2338,24.95,12.04,47.25,17.55,37.32,2028,0,0
 Emersonn,Ipswich,Premier League,Striker,22.4,970,24.9,12.02,47.17,17.52,37.38,2031,0,0
 Harry Wilson,Leeds,Premier League,Attacking mid / winger,29.8,752,24.89,12.01,47.13,17.51,37.24,2030,0,0
 Lucas Herrington,Hull,Premier League,Centre-back,19.3,770,24.87,12.12,46.6,17.53,37.04,2031,0,0
@@ -739,7 +736,6 @@ Billy Gilmour,Napoli,Serie A,Central midfielder,25.5,1358,18.65,8.83,36.2,13.07,
 Nicolò Fagioli,Fiorentina,Serie A,Central midfielder,25.9,952,18.65,8.31,37.73,13.22,28.09,,0,0
 Aleix García,Leverkusen,Bundesliga,Central midfielder,29.5,1877,18.64,8.82,36.19,13.07,28.29,2029,0,0
 Radek Vítek,Middlesbrough,Championship,Goalkeeper,23.2,2125,18.64,8.32,37.6,13.22,28.07,,0,0
-Jeremy Monga,Swansea,Championship,Attacking mid / winger,17.5,25,18.63,8.82,36.16,13.06,28.27,2031,1,0
 Hugo Larsson,Fulham,Premier League,Central midfielder,22.5,372,18.62,8.3,37.67,13.2,28.05,,0,0
 Ola Aina,Nottingham Forest,Premier League,Full-back / wing-back,30.2,534,18.62,8.81,36.14,13.05,28.26,2028,0,0
 Kenneth Taylor,Lazio,Serie A,Central midfielder,24.6,1108,18.61,8.81,36.12,13.04,28.24,2030,0,0
@@ -797,7 +793,6 @@ Promise David,Union St.Gilloise,Belgian Pro League,Striker,25.5,63,17.41,8.22,34
 Aboubakar Nagida,Rennes,Ligue 1,Full-back / wing-back,21.5,1644,17.39,8.21,34.21,12.19,26.46,2029,0,0
 Pietro Comuzzo,Torino,Serie A,Centre-back,21.8,1302,17.38,7.69,35.37,12.33,26.19,,0,0
 Ibrahima Ba,Sporting,Liga Portugal,Centre-back,21.6,428,17.33,8.18,34.44,12.14,26.47,2031,0,0
-Kennet Eichhorn,Hertha Berlin,2. Bundesliga,Central midfielder,17.4,0,17.33,8.19,34.09,12.15,26.38,2031,1,0
 Tommy Conway,Middlesbrough,Championship,Attacking mid / winger,24.4,1191,17.29,7.65,35.17,12.26,26.05,,0,0
 Jordan Pickford,Everton,Premier League,Goalkeeper,32.8,1970,17.23,8.13,33.88,12.07,26.22,2029,0,0
 Juma Bah,Augsburg,Bundesliga,Centre-back,20.7,646,17.23,7.62,35.05,12.21,25.96,,0,0
@@ -810,7 +805,6 @@ Ramón Sosa,Palmeiras,Brasileirão,Striker,27.3,1386,17.07,8.06,33.58,11.97,25.9
 Dusan Vlahovic,Besiktas,Süper Lig,Striker,26.9,1364,17.06,8.06,33.55,11.96,25.96,2029,0,0
 Dies Janse,Ajax,Eredivisie,Centre-back,20.9,617,17.05,7.54,34.69,12.09,25.7,,0,0
 Lukas Nmecha,Leeds,Premier League,Striker,28.0,479,17.02,8.04,33.48,11.93,25.91,2027,0,0
-Abdellah Ouazane,Ajax,Eredivisie,Attacking mid / winger,17.9,553,17.01,8.03,33.45,11.92,25.88,2028,0,0
 Serge Gnabry,Bayern,Bundesliga,Attacking mid / winger,31.5,347,17.0,8.03,33.43,11.91,25.87,2028,0,0
 Oihan Sancet,Athletic Club,La Liga,Attacking mid / winger,26.7,1016,16.99,8.02,33.53,11.91,25.86,2032,0,0
 Deniz Gül,Galatasaray,Süper Lig,Striker,22.5,921,16.98,8.04,32.93,11.92,25.72,2031,0,0
@@ -904,7 +898,6 @@ Gustaf Lagerbielke,Braga,Liga Portugal,Centre-back,26.7,896,15.29,7.12,31.08,10.
 Nacho Pérez,Levante,La Liga,Full-back / wing-back,18.3,1130,15.29,7.12,31.07,10.71,23.51,2028,0,0
 Pablo Rosario,Porto,Liga Portugal,Central midfielder,30.0,1697,15.25,7.1,30.99,10.68,23.45,2029,0,0
 Lorenzo Colombo,Genoa,Serie A,Striker,24.8,431,15.25,7.1,31.0,10.68,23.46,2029,0,0
-Adri Mehmeti,New York,MLS,Central midfielder,17.7,2802,15.25,7.1,30.99,10.68,23.45,2028,0,0
 Federico Dimarco,Inter,Serie A,Full-back / wing-back,29.1,1487,15.24,7.1,30.97,10.67,23.44,2027,0,0
 Fabio Gruber,Mainz,Bundesliga,Centre-back,24.3,972,15.24,6.74,31.01,10.81,22.97,,0,0
 Darryl Bakola,Sassuolo,Serie A,Central midfielder,19.1,800,15.23,6.64,31.27,10.81,23.2,,0,0
@@ -984,7 +977,6 @@ Eddie Nketiah,Crystal Palace,Premier League,Striker,27.6,778,14.2,6.59,28.98,9.9
 Kauã Prates,Borussia Dortmund,Bundesliga,Full-back / wing-back,18.4,28,14.2,6.59,28.97,9.91,21.93,2031,1,0
 Jorge Cuenca,Fulham,Premier League,Centre-back,27.1,265,14.18,6.58,28.93,9.9,21.9,2028,1,0
 Alan Minda,Atletico MG,Brasileirão,Striker,23.6,985,14.18,6.58,28.93,9.9,21.9,2031,0,0
-Xavier Mandza,Nice,Ligue 1,Centre-back,17.7,898,14.17,6.14,29.39,10.06,21.62,,0,0
 Ismaël Doukouré,Strasbourg,Ligue 1,Centre-back,23.4,574,14.16,6.58,28.9,9.89,21.87,2028,0,0
 Manor Solomon,West Ham,Championship,Attacking mid / winger,27.4,1535,14.16,6.69,27.99,9.93,21.62,2029,0,0
 Daniel James,Leeds,Premier League,Attacking mid / winger,29.1,355,14.14,6.13,29.32,10.03,21.58,,0,0
@@ -1024,7 +1016,6 @@ Samuel Wiafe,Genoa,Serie A,Central midfielder,18.5,519,13.64,6.33,28.15,9.52,21.
 Andre Brooks,Norwich,Championship,Attacking mid / winger,23.3,1713,13.63,6.34,27.72,9.55,20.99,2031,0,0
 Christos Mouzakitis,Hull,Premier League,Central midfielder,20.0,65,13.63,6.33,28.12,9.51,21.07,2031,1,0
 Oumar Camara,Vitoria de Guimaraes,Liga Portugal,Attacking mid / winger,19.6,1100,13.6,6.32,28.07,9.49,21.03,2029,0,0
-Djibril Ouziad,Le Havre,Ligue 1,Full-back / wing-back,17.7,1051,13.59,6.31,28.03,9.48,21.0,2030,0,0
 Samed Bazdar,St.Truiden,Belgian Pro League,Striker,22.9,880,13.57,6.3,28.01,9.47,20.98,2031,0,0
 Emmanuel Agbadou,Besiktas,Süper Lig,Centre-back,29.5,1453,13.57,6.3,27.99,9.47,20.97,2030,0,0
 Artem Karpukas,Zenit,Russian Premier League,Central midfielder,24.5,1400,13.54,6.31,27.3,9.48,20.74,2031,0,0
@@ -1145,7 +1136,6 @@ Ferran Jutglà,Celta Vigo,La Liga,Striker,27.9,1227,11.94,5.48,24.95,8.33,18.54,
 Juan Rodríguez,Cagliari,Serie A,Centre-back,21.6,1321,11.93,5.48,24.93,8.32,18.52,2030,0,0
 Isaac Cossier,Lille,Ligue 1,Centre-back,20.1,459,11.93,5.48,24.92,8.32,18.52,2030,0,0
 Diogo Sousa,Strasbourg,Ligue 1,Central midfielder,20.9,726,11.92,5.49,24.85,8.32,18.51,2031,0,0
-Marc Santos,Levante,La Liga,Full-back / wing-back,16.1,500,11.91,5.13,25.38,8.45,18.4,,0,0
 Felipe Augusto,Zenit,Russian Premier League,Striker,22.9,434,11.9,5.07,25.5,8.42,18.5,,0,0
 Nicolò Zaniolo,Udinese,Serie A,Attacking mid / winger,27.5,828,11.89,5.52,24.59,8.3,18.38,2029,0,0
 Morgan Whittaker,Middlesbrough,Championship,Attacking mid / winger,26.0,442,11.89,5.43,24.91,8.3,18.53,2030,0,0
@@ -1680,7 +1670,6 @@ Bright Arrey-Mbi,Braga,Liga Portugal,Centre-back,23.8,400,7.06,2.85,16.53,4.82,1
 Alan Lescano,Vasco da Gama,Brasileirão,Attacking mid / winger,25.1,1078,7.05,2.85,16.5,4.82,11.29,,0,0
 Gianluca Busio,Venezia,Serie A,Attacking mid / winger,24.6,834,7.05,2.85,16.5,4.81,11.29,,0,0
 José Ángel Carmona,Sevilla,La Liga,Full-back / wing-back,24.9,118,7.04,2.84,16.48,4.81,11.27,,1,0
-Louis Lemke,Hamburg,Bundesliga,Full-back / wing-back,17.2,409,7.04,2.84,16.48,4.81,11.27,,0,0
 Bart van Rooij,Twente,Eredivisie,Full-back / wing-back,25.6,1271,7.04,2.84,16.48,4.81,11.27,,0,0
 Amadou Haidara,Lens,Ligue 1,Central midfielder,28.9,1160,7.03,2.98,16.26,4.8,11.51,2029,0,0
 Mario Stroeykens,Anderlecht,Belgian Pro League,Central midfielder,22.2,1082,7.03,2.84,16.46,4.8,11.26,,0,0
@@ -2378,7 +2367,6 @@ Martim Neto,Elche,La Liga,Attacking mid / winger,23.9,691,3.96,1.47,10.29,2.6,6.
 Nehuén Pérez,Porto,Liga Portugal,Centre-back,26.5,293,3.96,1.37,10.35,2.61,6.85,,0,0
 Ibrahima Baldé,Lorient,Ligue 1,Striker,23.9,428,3.96,1.47,10.3,2.6,6.87,2028,0,0
 Aleksandr Sobolev,Zenit,Russian Premier League,Striker,29.8,1336,3.96,1.47,10.29,2.6,6.87,2027,0,0
-Jayden Onia-Seke,Anderlecht,Belgian Pro League,Attacking mid / winger,17.6,504,3.96,1.47,10.29,2.6,6.87,2027,0,0
 Aaron Zehnter,Wolfsburg,2. Bundesliga,Full-back / wing-back,22.1,237,3.95,1.47,10.28,2.6,6.86,2030,1,0
 Max O'Leary,WBA,Championship,Goalkeeper,30.2,2249,3.95,1.47,10.26,2.59,6.85,2029,0,0
 Malcolm Lohunanu-Mbasi,KV Mechelen,Belgian Pro League,Striker,18.6,856,3.94,1.37,10.29,2.6,6.81,,0,1
@@ -2912,7 +2900,6 @@ Arda Kurtulan,Goztepe,Süper Lig,Full-back / wing-back,24.1,1511,2.72,0.89,7.5,1
 Shafiq Nandja,Hamburg,Bundesliga,Centre-back,19.9,384,2.72,0.89,7.52,1.75,4.87,,0,0
 Rocco Vata,Watford,Championship,Attacking mid / winger,21.7,579,2.72,0.92,7.28,1.72,4.87,2028,0,0
 Ime Okon,Hannover,2. Bundesliga,Centre-back,22.8,272,2.71,0.92,7.26,1.72,4.86,2029,0,0
-Xander Dierckx,Royal Antwerp,Belgian Pro League,Central midfielder,17.8,628,2.71,0.92,7.26,1.72,4.86,2027,0,0
 Sergey Babkin,Lokomotiv Moscow,Russian Premier League,Central midfielder,24.2,1473,2.71,0.92,7.27,1.72,4.86,2031,0,0
 Check Keita,Sporting Charleroi,Belgian Pro League,Centre-back,23.7,1252,2.7,0.89,7.46,1.72,4.84,,0,0
 Thiago Borbas,Atletico MG,Brasileirão,Striker,24.7,508,2.7,0.89,7.46,1.72,4.85,,0,0
@@ -3333,7 +3320,6 @@ Michael Steinwender,Bochum,2. Bundesliga,Full-back / wing-back,26.6,1549,2.07,0.
 Wesley Hoedt,AZ Alkmaar,Eredivisie,Centre-back,32.8,1123,2.07,0.67,5.93,1.29,3.77,,0,0
 Maximilian Rohr,Elversberg,Bundesliga,Centre-back,31.5,1344,2.07,0.65,5.75,1.29,3.75,2028,0,0
 David de Gea,Fiorentina,Serie A,Goalkeeper,36.1,1504,2.06,0.65,5.72,1.29,3.74,2028,0,0
-Anthony Philips,Kortrijk,Belgian Pro League,Central midfielder,17.7,510,2.06,0.67,5.89,1.28,3.75,,0,1
 Daniel Oyegoke,Lincoln City,Championship,Full-back / wing-back,24.0,929,2.06,0.65,5.7,1.28,3.72,2030,0,0
 Djé D'Avilla,Chicago,MLS,Central midfielder,23.6,2528,2.06,0.65,5.7,1.28,3.72,2029,0,0
 Ethan Pye,Stockport County,League One,Centre-back,23.9,1828,2.06,0.67,5.89,1.29,3.75,,0,0
@@ -5154,7 +5140,6 @@ Harold Voyer,Le Mans,Ligue 1,Centre-back,29.8,926,0.72,0.26,2.26,0.44,1.34,2028,
 Derry John Murkin,Derby,Championship,Full-back / wing-back,27.4,0,0.72,0.26,2.28,0.45,1.35,2029,1,0
 Caíque Gonçalves,Vitoria,Brasileirão,Centre-back,31.2,2576,0.72,0.26,2.4,0.44,1.38,,0,0
 Adama Sidibeh,Stockport County,League One,Striker,28.5,39,0.72,0.26,2.28,0.45,1.35,2028,1,0
-Samsy Keita,Montreal,MLS,Goalkeeper,17.4,383,0.72,0.26,2.29,0.45,1.36,2029,0,0
 Juan Cruz,Malaga,La Liga,Attacking mid / winger,26.7,420,0.72,0.26,2.39,0.44,1.37,,0,0
 Jan Bürger,PEC Zwolle,Eredivisie,Full-back / wing-back,19.8,315,0.72,0.26,2.27,0.45,1.35,2029,0,0
 André Carrillo,Corinthians,Brasileirão,Central midfielder,35.5,1421,0.72,0.26,2.4,0.44,1.38,,0,0
@@ -5822,7 +5807,6 @@ Thomas Van den Keybus,Westerlo,Belgian Pro League,Central midfielder,25.7,128,0.
 Daniil Khlusevich,FC Rostov,Russian Premier League,Full-back / wing-back,25.8,179,0.51,0.19,1.79,0.32,1.01,,1,0
 Magomed Ozdoev,FC Krasnodar,Russian Premier League,Attacking mid / winger,34.1,424,0.51,0.19,1.62,0.32,0.95,2028,0,0
 Devin Padelford,New York,MLS,Full-back / wing-back,24.0,1599,0.51,0.19,1.79,0.32,1.01,,0,0
-Will Gray,Shrewsbury,League Two,Central midfielder,17.7,1137,0.51,0.19,1.8,0.32,1.02,,0,1
 Herman Johansson,FC Dallas,MLS,Full-back / wing-back,29.2,2372,0.51,0.19,1.62,0.32,0.96,2029,0,0
 Cedric Teguia,Moreirense,Liga Portugal,Attacking mid / winger,25.2,0,0.51,0.18,1.79,0.31,1.0,,1,0
 Tinga,Coritiba,Brasileirão,Full-back / wing-back,33.3,2155,0.51,0.19,1.79,0.32,1.01,,0,0

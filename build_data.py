@@ -23,6 +23,8 @@ import fee_model as fm   # noqa: E402
 import tv_roads as tr    # noqa: E402
 
 OUT = Path(__file__).resolve().parent / "data"
+# players who objected (columns: player_id, note). Kept outside this repo on purpose: the repo is public, the list must not be
+EXCLUDED = BASE / "transfermarkt" / "excluded_players.csv"
 LEAGUE_NAMES = {
     "ENG-Premier League": "Premier League", "ENG-Championship": "Championship", "ENG-League One": "League One",
     "ENG-League Two": "League Two", "ITA-Serie A": "Serie A", "ESP-La Liga": "La Liga", "GER-Bundesliga": "Bundesliga",
@@ -43,6 +45,12 @@ def clean_name(x):
 
 def players(prices):
     v = prices[prices["league"].isin(LEAGUE_NAMES)].copy()
+    v = v[v["age"] >= 18]                                    # no published price on a minor (a missing age is left out too)
+    if EXCLUDED.exists():                                    # players who asked not to be shown
+        out_ids = pd.read_csv(EXCLUDED)["player_id"]
+        unknown = set(out_ids) - set(prices["player_id"])
+        v = v[~v["player_id"].isin(out_ids)]
+        print(f"left out on request: {len(out_ids)}" + (f" | !!! ids not in the prices: {sorted(unknown)}" if unknown else ""))
     out = pd.DataFrame({
         "player": v["player_name"].map(clean_name), "team": v["team_name"].map(clean_name),
         "league": v["league"].map(LEAGUE_NAMES), "role": v["role"].map(ROLE_NAMES),

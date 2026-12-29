@@ -14,6 +14,7 @@ import streamlit as st
 
 HERE = Path(__file__).parent
 SITE = "https://davidegualano.com"
+PRIVACY = SITE + "/privacy.html"          # the notice of the site covers the app too: keep the two in line
 NEWSLETTER = "https://the-cutback.beehiiv.com"
 
 # palette: validated against the page surface (#D7D1CF) — up / down / third series; gray only for reference marks
@@ -24,8 +25,7 @@ st.set_page_config(page_title="What would he cost? · Davide Gualano", page_icon
 
 st.markdown(f"""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap');
-html, body, [class*="css"], .stMarkdown, .stDataFrame, button, input {{ font-family: 'Source Sans 3', sans-serif; }}
+html, body, [class*="css"], .stMarkdown, .stDataFrame, button, input {{ font-family: 'Source Sans 3', 'Source Sans', 'Source Sans Pro', sans-serif; }}
 .block-container {{ padding-top: 2rem; padding-bottom: 3rem; max-width: 1100px; }}
 h1 {{ font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.2rem; }}
 .lede {{ font-size: 1.15rem; color: {MUTED}; max-width: 720px; margin-bottom: 0.4rem; }}
@@ -69,7 +69,7 @@ def eur(x):
 
 
 def theme(chart, height=None):
-    c = chart.configure_view(strokeWidth=0).configure(background="transparent", font="Source Sans 3, sans-serif",
+    c = chart.configure_view(strokeWidth=0).configure(background="transparent", font="Source Sans 3, Source Sans, Source Sans Pro, sans-serif",
                                                       autosize=alt.AutoSizeParams(type="fit-x", contains="padding"),
                                                       padding={"left": 28, "right": 34, "top": 6, "bottom": 4}) \
         .configure_axis(labelColor=MUTED, titleColor=MUTED, gridColor="#C4BDBA", domainColor="#B5ADA9",
@@ -130,7 +130,7 @@ with tab_price:
         leagues = f1.multiselect("League", sorted(players["league"].unique()))
         roles = f2.multiselect("Role", ROLES)
         f3, f4 = st.columns(2)
-        ages = f3.slider("Age", 16, 40, (16, 40))
+        ages = f3.slider("Age", 18, 40, (18, 40))
         mins = f4.slider("Minutes this season, at least", 0, 2500, 0, step=100)
     v = players[players["minutes"] >= mins]
     if leagues:
@@ -208,7 +208,7 @@ with tab_price:
                              hide_index=True, width="stretch")
     st.markdown(f"<div class='small'>Prices of {pd.Timestamp(market['priced_on']).strftime('%-d %B %Y')}. "
                 f"{market['few']:,} players have few minutes this season and {market['contract_read']}% have a contract I could read: "
-                f"both are marked.</div>", unsafe_allow_html=True)
+                f"both are marked. Are you one of these players? <a href='{PRIVACY}#players'>What I use and how to object</a>.</div>", unsafe_allow_html=True)
 
 # ---------------------------------------------------------------- 2. what moves a fee
 with tab_market:
@@ -398,7 +398,8 @@ to date without those values, and because on the same fees it misses less ({mine
 
 **Data.** Player numbers come from my own models on event data. Fees are the ones reported in the press and on
 Transfermarkt; wage bills are public estimates; page views and contract years come from Wikipedia. Nothing here
-republishes anyone's data: the prices are my model's. On paid work I can run the same pipeline on your licensed data.
+republishes anyone's data: the prices are my model's. Players under 18 are left out. What I use about a player, and how he
+can object: [privacy]({PRIVACY}#players). On paid work I can run the same pipeline on your licensed data.
 
 Built with Python and Streamlit; AI helped me build and edit it, as usual, to be fair.
 """)
@@ -411,5 +412,6 @@ st.markdown(f"""
 gone for others, the video checks to run and a sign / monitor / pass verdict, with the limits stated.
 <br><br>Not buying yet? <a href='{NEWSLETTER}'>The Cutback</a> publishes this kind of work in full, misses included.
 </div>
-<div class='small' style='margin-top:10px'>Davide Gualano · Turin · <a href='{SITE}'>davidegualano.com</a></div>
+<div class='small' style='margin-top:10px'>Davide Gualano · Turin · VAT no. (P.IVA) 13302000016 ·
+<a href='mailto:davide@davidegualano.com'>davide@davidegualano.com</a> · <a href='{SITE}'>davidegualano.com</a> · <a href='{PRIVACY}'>Privacy</a></div>
 """  , unsafe_allow_html=True)
