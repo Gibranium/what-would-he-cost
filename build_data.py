@@ -43,9 +43,17 @@ def clean_name(x):
     return x[2:-2] if x.startswith("['") and x.endswith("']") else x
 
 
+def adult(ids):
+    """True for who has turned 18 today, by the birth date and not by the rounded age of the prices (17.96 reads 18.0). A date
+    estimated from the match files counts as the latest it can be; no date = left out."""
+    b = pd.read_csv(BASE / "data" / "bio" / "player_bio.csv", usecols=["player_id", "birth_date", "birth_from", "birth_hi"]).set_index("player_id")
+    born = pd.to_datetime(b["birth_date"].where(b["birth_from"] != "matches", b["birth_hi"]))
+    return (ids.map(born) <= pd.Timestamp.today().normalize() - pd.DateOffset(years=18)).to_numpy()
+
+
 def players(prices):
     v = prices[prices["league"].isin(LEAGUE_NAMES)].copy()
-    v = v[v["age"] >= 18]                                    # no published price on a minor (a missing age is left out too)
+    v = v[adult(v["player_id"])]                             # no published price on a minor
     if EXCLUDED.exists():                                    # players who asked not to be shown
         out_ids = pd.read_csv(EXCLUDED)["player_id"]
         unknown = set(out_ids) - set(prices["player_id"])
@@ -182,7 +190,7 @@ if __name__ == "__main__":
     prices = pd.read_csv(tr.OUT / "prices_now.csv")
     rows = pd.read_csv(tr.OUT / "fee_model_rows.csv", parse_dates=["date"], low_memory=False)
     p = players(prices)
-    d = fm.add_contract(fm.add_views(fm.moves()))
+    d = fm.add_contract(fm.add_views(fm.moves(), everyone=True))
     n = fm.players_now(tr.saved_scored(), d)
     m = {"moves": int(len(d)), "trained_until": str(d["date"].max().date()), "priced_on": str(pd.Timestamp((tr.OUT / "prices_now.csv").stat().st_mtime, unit="s").date()),
          "players": int(len(p)), "leagues": int(p["league"].nunique()),

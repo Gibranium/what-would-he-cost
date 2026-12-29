@@ -1,345 +1,345 @@
 {
- "moves": 3235,
+ "moves": 3880,
  "trained_until": "2026-09-10",
- "priced_on": "2026-12-25",
- "players": 7880,
+ "priced_on": "2026-12-29",
+ "players": 7661,
  "leagues": 17,
  "contract_read": 48,
- "few": 1165,
- "unknown": 177,
+ "few": 965,
+ "unknown": 137,
  "checks": {
-  "rows": 1687,
+  "rows": 2002,
   "pooled": [
    {
     "method": "My price",
-    "miss": 55.9,
-    "bias": -1.5
+    "miss": 55.4,
+    "bias": -0.2
    },
    {
     "method": "My price, buyer known",
-    "miss": 44.2,
-    "bias": -2.5
+    "miss": 46.6,
+    "bias": 0.9
    },
    {
     "method": "Transfermarkt value at the move",
-    "miss": 50.6,
-    "bias": -3.6
+    "miss": 48.8,
+    "bias": -6.4
    },
    {
     "method": "My old model",
-    "miss": 63.0,
-    "bias": 8.7
+    "miss": 65.8,
+    "bias": 8.6
    }
   ],
   "windows": [
    {
     "window": "summer 2024",
     "method": "My price",
-    "miss": 55.1,
-    "moves": 446
+    "miss": 51.2,
+    "moves": 525
    },
    {
     "window": "summer 2024",
     "method": "My price, buyer known",
-    "miss": 43.3,
-    "moves": 446
+    "miss": 40.7,
+    "moves": 525
    },
    {
     "window": "summer 2024",
     "method": "Transfermarkt value at the move",
-    "miss": 48.0,
-    "moves": 446
+    "miss": 47.6,
+    "moves": 525
    },
    {
     "window": "summer 2024",
     "method": "My old model",
-    "miss": 59.8,
-    "moves": 446
+    "miss": 62.6,
+    "moves": 525
    },
    {
     "window": "winter 2025",
     "method": "My price",
-    "miss": 60.8,
-    "moves": 101
+    "miss": 58.0,
+    "moves": 118
    },
    {
     "window": "winter 2025",
     "method": "My price, buyer known",
-    "miss": 66.5,
-    "moves": 101
+    "miss": 76.3,
+    "moves": 118
    },
    {
     "window": "winter 2025",
     "method": "Transfermarkt value at the move",
-    "miss": 83.3,
-    "moves": 101
+    "miss": 75.3,
+    "moves": 118
    },
    {
     "window": "winter 2025",
     "method": "My old model",
-    "miss": 88.2,
-    "moves": 101
+    "miss": 108.6,
+    "moves": 118
    },
    {
     "window": "summer 2025",
     "method": "My price",
-    "miss": 53.6,
-    "moves": 545
+    "miss": 53.2,
+    "moves": 642
    },
    {
     "window": "summer 2025",
     "method": "My price, buyer known",
-    "miss": 40.6,
-    "moves": 545
+    "miss": 44.4,
+    "moves": 642
    },
    {
     "window": "summer 2025",
     "method": "Transfermarkt value at the move",
-    "miss": 49.3,
-    "moves": 545
+    "miss": 46.1,
+    "moves": 642
    },
    {
     "window": "summer 2025",
     "method": "My old model",
-    "miss": 60.2,
-    "moves": 545
+    "miss": 62.0,
+    "moves": 642
    },
    {
     "window": "winter 2026",
     "method": "My price",
+    "miss": 55.9,
+    "moves": 103
+   },
+   {
+    "window": "winter 2026",
+    "method": "My price, buyer known",
+    "miss": 59.3,
+    "moves": 103
+   },
+   {
+    "window": "winter 2026",
+    "method": "Transfermarkt value at the move",
     "miss": 56.9,
-    "moves": 68
-   },
-   {
-    "window": "winter 2026",
-    "method": "My price, buyer known",
-    "miss": 54.6,
-    "moves": 68
-   },
-   {
-    "window": "winter 2026",
-    "method": "Transfermarkt value at the move",
-    "miss": 65.7,
-    "moves": 68
+    "moves": 103
    },
    {
     "window": "winter 2026",
     "method": "My old model",
-    "miss": 58.8,
-    "moves": 68
+    "miss": 66.1,
+    "moves": 103
    },
    {
     "window": "summer 2026",
     "method": "My price",
-    "miss": 57.9,
-    "moves": 527
+    "miss": 60.6,
+    "moves": 614
    },
    {
     "window": "summer 2026",
     "method": "My price, buyer known",
-    "miss": 43.1,
-    "moves": 527
+    "miss": 46.1,
+    "moves": 614
    },
    {
     "window": "summer 2026",
     "method": "Transfermarkt value at the move",
-    "miss": 46.0,
-    "moves": 527
+    "miss": 46.2,
+    "moves": 614
    },
    {
     "window": "summer 2026",
     "method": "My old model",
-    "miss": 64.2,
-    "moves": 527
+    "miss": 64.3,
+    "moves": 614
    }
   ],
   "where": [
    {
     "group": "All",
     "segment": "All fees",
-    "moves": 1687,
-    "mine": 55.9,
-    "told": 44.2,
-    "tm": 50.6
+    "moves": 2002,
+    "mine": 55.4,
+    "told": 46.6,
+    "tm": 48.8
    },
    {
     "group": "My price",
     "segment": "under \u20ac2m",
-    "moves": 509,
-    "mine": 65.6,
-    "told": 58.2,
-    "tm": 88.9
+    "moves": 617,
+    "mine": 68.2,
+    "told": 58.1,
+    "tm": 87.5
    },
    {
     "group": "My price",
     "segment": "\u20ac2\u20135m",
-    "moves": 399,
-    "mine": 69.1,
-    "told": 55.8,
-    "tm": 50.7
+    "moves": 488,
+    "mine": 66.0,
+    "told": 54.5,
+    "tm": 50.3
    },
    {
     "group": "My price",
     "segment": "\u20ac5\u201315m",
-    "moves": 385,
-    "mine": 56.7,
-    "told": 39.6,
-    "tm": 44.5
+    "moves": 467,
+    "mine": 53.8,
+    "told": 39.9,
+    "tm": 43.1
    },
    {
     "group": "My price",
     "segment": "\u20ac15\u201340m",
-    "moves": 300,
-    "mine": 42.1,
-    "told": 31.0,
-    "tm": 31.9
+    "moves": 344,
+    "mine": 39.2,
+    "told": 33.7,
+    "tm": 27.5
    },
    {
     "group": "My price",
     "segment": "\u20ac40m and over",
-    "moves": 94,
-    "mine": 38.7,
-    "told": 27.1,
+    "moves": 86,
+    "mine": 32.4,
+    "told": 30.8,
     "tm": 27.1
    },
    {
     "group": "Age",
     "segment": "21 and under",
-    "moves": 152,
-    "mine": 61.7,
-    "told": 39.7,
-    "tm": 50.0
+    "moves": 176,
+    "mine": 58.1,
+    "told": 40.6,
+    "tm": 45.9
    },
    {
     "group": "Age",
     "segment": "22\u201324",
-    "moves": 505,
-    "mine": 57.2,
-    "told": 40.8,
+    "moves": 600,
+    "mine": 52.7,
+    "told": 41.2,
     "tm": 50.0
    },
    {
     "group": "Age",
     "segment": "25\u201327",
-    "moves": 541,
-    "mine": 55.2,
+    "moves": 645,
+    "mine": 54.9,
     "told": 47.1,
-    "tm": 43.0
+    "tm": 42.9
    },
    {
     "group": "Age",
     "segment": "28\u201330",
-    "moves": 333,
-    "mine": 55.7,
-    "told": 47.7,
-    "tm": 50.0
+    "moves": 399,
+    "mine": 57.3,
+    "told": 49.7,
+    "tm": 48.8
    },
    {
     "group": "Age",
     "segment": "31 and over",
-    "moves": 156,
-    "mine": 55.0,
-    "told": 47.5,
-    "tm": 71.5
+    "moves": 182,
+    "mine": 50.6,
+    "told": 53.6,
+    "tm": 72.7
    },
    {
     "group": "Role",
     "segment": "Goalkeeper",
-    "moves": 95,
-    "mine": 51.8,
-    "told": 44.5,
-    "tm": 63.6
+    "moves": 116,
+    "mine": 65.3,
+    "told": 52.7,
+    "tm": 64.0
    },
    {
     "group": "Role",
     "segment": "Centre-back",
-    "moves": 283,
-    "mine": 57.5,
-    "told": 40.9,
+    "moves": 353,
+    "mine": 55.6,
+    "told": 43.9,
     "tm": 50.0
    },
    {
     "group": "Role",
     "segment": "Full-back / wing-back",
-    "moves": 239,
-    "mine": 57.0,
-    "told": 51.5,
+    "moves": 286,
+    "mine": 57.4,
+    "told": 48.3,
     "tm": 48.5
    },
    {
     "group": "Role",
     "segment": "Central midfielder",
-    "moves": 281,
-    "mine": 61.2,
-    "told": 41.8,
-    "tm": 44.6
+    "moves": 320,
+    "mine": 59.0,
+    "told": 43.8,
+    "tm": 44.5
    },
    {
     "group": "Role",
     "segment": "Attacking mid / winger",
-    "moves": 474,
-    "mine": 50.7,
-    "told": 42.4,
-    "tm": 50.0
+    "moves": 552,
+    "mine": 48.2,
+    "told": 44.5,
+    "tm": 46.5
    },
    {
     "group": "Role",
     "segment": "Striker",
-    "moves": 315,
-    "mine": 59.4,
-    "told": 49.1,
+    "moves": 375,
+    "mine": 56.1,
+    "told": 47.8,
     "tm": 50.0
    }
   ],
-  "inside80": 83,
-  "inside50": 50,
+  "inside80": 82,
+  "inside50": 51,
   "ten_million": {
    "q10": 4.0,
-   "q25": 6.4,
-   "q75": 14.6,
-   "q90": 19.6
+   "q25": 6.7,
+   "q75": 14.9,
+   "q90": 20.6
   },
-  "brazil_cheap": 1.48,
-  "brazil_cheap_fees": 61,
-  "pl_buyer_ratio": 1.14,
-  "other_buyer_ratio": 0.93
+  "brazil_cheap": 1.34,
+  "brazil_cheap_fees": 80,
+  "pl_buyer_ratio": 1.19,
+  "other_buyer_ratio": 0.94
  },
  "effects": {
   "age": [
    {
     "group": "player priced about \u20ac2m",
     "age": 18,
-    "pct": 307.1
+    "pct": 295.1
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 19,
-    "pct": 220.2
+    "pct": 216.2
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 20,
-    "pct": 155.0
+    "pct": 153.6
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 21,
-    "pct": 105.9
+    "pct": 105.5
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 22,
-    "pct": 68.8
+    "pct": 69.0
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 23,
-    "pct": 40.0
+    "pct": 40.3
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 24,
-    "pct": 17.6
+    "pct": 17.8
    },
    {
     "group": "player priced about \u20ac2m",
@@ -349,72 +349,72 @@
    {
     "group": "player priced about \u20ac2m",
     "age": 26,
-    "pct": -14.0
+    "pct": -14.3
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 27,
-    "pct": -25.4
+    "pct": -26.0
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 28,
-    "pct": -34.6
+    "pct": -35.5
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 29,
-    "pct": -42.2
+    "pct": -43.4
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 30,
-    "pct": -48.5
+    "pct": -49.9
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 31,
-    "pct": -62.6
+    "pct": -63.0
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 32,
-    "pct": -72.6
+    "pct": -72.4
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 33,
-    "pct": -79.8
+    "pct": -79.2
    },
    {
     "group": "player priced about \u20ac2m",
     "age": 34,
-    "pct": -84.9
+    "pct": -84.3
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 18,
-    "pct": 277.3
+    "pct": 260.7
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 19,
-    "pct": 206.9
+    "pct": 197.1
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 20,
-    "pct": 149.2
+    "pct": 144.7
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 21,
-    "pct": 104.3
+    "pct": 101.7
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 22,
-    "pct": 68.2
+    "pct": 67.4
    },
    {
     "group": "player priced about \u20ac10m",
@@ -424,7 +424,7 @@
    {
     "group": "player priced about \u20ac10m",
     "age": 24,
-    "pct": 17.6
+    "pct": 17.8
    },
    {
     "group": "player priced about \u20ac10m",
@@ -434,82 +434,82 @@
    {
     "group": "player priced about \u20ac10m",
     "age": 26,
-    "pct": -14.1
+    "pct": -14.3
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 27,
-    "pct": -25.4
+    "pct": -25.9
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 28,
-    "pct": -34.5
+    "pct": -35.3
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 29,
-    "pct": -41.9
+    "pct": -43.0
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 30,
-    "pct": -48.0
+    "pct": -49.4
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 31,
-    "pct": -62.5
+    "pct": -62.7
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 32,
-    "pct": -72.7
+    "pct": -72.4
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 33,
-    "pct": -79.8
+    "pct": -79.3
    },
    {
     "group": "player priced about \u20ac10m",
     "age": 34,
-    "pct": -85.0
+    "pct": -84.3
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 18,
-    "pct": 144.8
+    "pct": 128.6
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 19,
-    "pct": 114.4
+    "pct": 104.9
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 20,
-    "pct": 88.9
+    "pct": 83.0
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 21,
-    "pct": 64.5
+    "pct": 61.9
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 22,
-    "pct": 45.2
+    "pct": 43.1
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 23,
-    "pct": 27.9
+    "pct": 26.6
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 24,
-    "pct": 12.8
+    "pct": 12.4
    },
    {
     "group": "player priced about \u20ac40m",
@@ -519,7 +519,7 @@
    {
     "group": "player priced about \u20ac40m",
     "age": 26,
-    "pct": -10.6
+    "pct": -10.7
    },
    {
     "group": "player priced about \u20ac40m",
@@ -529,59 +529,59 @@
    {
     "group": "player priced about \u20ac40m",
     "age": 28,
-    "pct": -27.4
+    "pct": -27.7
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 29,
-    "pct": -33.8
+    "pct": -34.3
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 30,
-    "pct": -39.3
+    "pct": -40.1
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 31,
-    "pct": -54.1
+    "pct": -53.7
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 32,
-    "pct": -65.3
+    "pct": -64.2
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 33,
-    "pct": -73.5
+    "pct": -72.1
    },
    {
     "group": "player priced about \u20ac40m",
     "age": 34,
-    "pct": -79.6
+    "pct": -78.1
    }
   ],
   "contract": [
    {
     "years": 0.5,
-    "pct": -54.1
+    "pct": -44.8
    },
    {
     "years": 1.0,
-    "pct": -35.5
+    "pct": -34.0
    },
    {
     "years": 1.5,
-    "pct": -15.4
+    "pct": -14.5
    },
    {
     "years": 2.0,
-    "pct": -12.4
+    "pct": -8.4
    },
    {
     "years": 2.5,
-    "pct": -11.8
+    "pct": -7.6
    },
    {
     "years": 3.0,
@@ -589,81 +589,81 @@
    },
    {
     "years": 4.0,
-    "pct": -1.4
+    "pct": -2.8
    },
    {
     "years": 5.0,
-    "pct": 7.4
+    "pct": 12.6
    }
   ],
   "sellers": [
    {
     "league": "Premier League",
-    "pct": 85.3
+    "pct": 76.2
    },
    {
     "league": "Brasileir\u00e3o",
-    "pct": 15.3
-   },
-   {
-    "league": "La Liga",
-    "pct": 4.6
-   },
-   {
-    "league": "Bundesliga",
-    "pct": 0.3
+    "pct": 6.5
    },
    {
     "league": "Serie A",
     "pct": 0.0
    },
    {
+    "league": "La Liga",
+    "pct": -5.6
+   },
+   {
     "league": "Ligue 1",
-    "pct": -5.7
+    "pct": -8.2
+   },
+   {
+    "league": "Bundesliga",
+    "pct": -9.2
    },
    {
     "league": "Liga Portugal",
-    "pct": -30.3
-   },
-   {
-    "league": "Belgian Pro League",
-    "pct": -30.7
+    "pct": -27.5
    },
    {
     "league": "Championship",
-    "pct": -35.7
+    "pct": -33.2
    },
    {
-    "league": "Russian Premier League",
-    "pct": -48.6
+    "league": "Belgian Pro League",
+    "pct": -33.3
    },
    {
     "league": "S\u00fcper Lig",
-    "pct": -50.6
+    "pct": -50.3
+   },
+   {
+    "league": "Russian Premier League",
+    "pct": -54.6
    },
    {
     "league": "Eredivisie",
-    "pct": -55.6
+    "pct": -56.1
    },
    {
     "league": "2. Bundesliga",
-    "pct": -56.2
+    "pct": -59.3
    },
    {
     "league": "Scottish Premiership",
-    "pct": -68.1
+    "pct": -69.9
    },
    {
     "league": "League One",
-    "pct": -73.6
-   },
-   {
-    "league": "League Two",
-    "pct": -74.1
+    "pct": -72.1
    },
    {
     "league": "MLS",
-    "pct": -74.3
+    "pct": -75.4
+   },
+   {
+    "league": "League Two",
+    "pct": -78.3
    }
   ],
   "roles": [
@@ -673,47 +673,47 @@
    },
    {
     "role": "Attacking mid / winger",
-    "pct": -14.2
+    "pct": -12.5
    },
    {
     "role": "Central midfielder",
-    "pct": -19.0
+    "pct": -16.4
    },
    {
     "role": "Centre-back",
-    "pct": -19.7
+    "pct": -19.4
    },
    {
     "role": "Full-back / wing-back",
-    "pct": -32.0
+    "pct": -32.4
    },
    {
     "role": "Goalkeeper",
-    "pct": -34.2
+    "pct": -36.8
    }
   ],
   "known": [
    {
     "times": 2,
-    "pct": 17.7
+    "pct": 20.2
    },
    {
     "times": 5,
-    "pct": 43.6
+    "pct": 50.7
    },
    {
     "times": 10,
-    "pct": 64.8
+    "pct": 76.8
    }
   ],
   "minutes": [
    {
     "share": 0.2,
-    "pct": -41.7
+    "pct": -41.9
    },
    {
     "share": 0.4,
-    "pct": -18.0
+    "pct": -18.2
    },
    {
     "share": 0.6,
@@ -721,17 +721,17 @@
    },
    {
     "share": 0.8,
-    "pct": 15.1
+    "pct": 15.3
    },
    {
     "share": 0.95,
-    "pct": 25.2
+    "pct": 25.5
    }
   ],
   "standing": [
    {
     "place": 0.1,
-    "pct": -27.1
+    "pct": -17.5
    },
    {
     "place": 0.5,
@@ -739,44 +739,44 @@
    },
    {
     "place": 0.9,
-    "pct": 36.5
+    "pct": 20.8
    }
   ],
   "level": {
-   "better": 7.8,
-   "better_first": 27.1
+   "better": 13.4,
+   "better_first": 25.5
   },
-  "summer": 27.7,
+  "summer": 28.1,
   "reference_players": 400,
   "buyer": {
-   "pl_same_money": 34.3,
-   "money_doubled": 37.7,
-   "pl_typical": 151.4,
-   "share_deals": 15,
-   "share_money": 47,
-   "big_fees": 68,
+   "pl_same_money": 29.9,
+   "money_doubled": 34.7,
+   "pl_typical": 141.2,
+   "share_deals": 14,
+   "share_money": 45,
+   "big_fees": 69,
    "big_fees_pl": 55
   },
   "years": [
    {
     "year": 2021,
-    "pct": -7.9
+    "pct": -8.0
    },
    {
     "year": 2022,
-    "pct": -13.6
+    "pct": -10.3
    },
    {
     "year": 2023,
-    "pct": -14.1
+    "pct": -11.4
    },
    {
     "year": 2024,
-    "pct": -9.5
+    "pct": -5.5
    },
    {
     "year": 2025,
-    "pct": -5.0
+    "pct": -2.4
    },
    {
     "year": 2026,

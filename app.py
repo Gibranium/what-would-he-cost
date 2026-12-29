@@ -238,7 +238,7 @@ with tab_market:
     cv = dict(zip(ct["years"], ct["pct"]))
     ct["years left"] = ct["years"].map(lambda y: "6 months" if y == .5 else ("1 year" if y == 1 else f"{y:g} years"))
     st.markdown(f"Against three years left. With one year the same player goes for **{cv[1.0]:+.0f}%**, with six months for "
-                f"**{cv[0.5]:+.0f}%**. From three years up it barely matters. I read the end of the contract on the player's Wikipedia "
+                f"**{cv[0.5]:+.0f}%**. Between three and four years it barely matters. I read the end of the contract on the player's Wikipedia "
                 f"page: found for {market['contract_read']}% of the players, the others are priced as if it were a usual one.")
     st.altair_chart(effect_bars(ct, "years left", sort=list(ct["years left"]), ref_note="vs three years left"), width="stretch", theme=None)
 
@@ -293,7 +293,9 @@ with tab_market:
 
     st.subheader("Summer or winter")
     st.markdown(f"The same player fetches **{fx['summer']:+.0f}%** in a summer window against a winter one. "
-                f"Each player is priced with his league's usual mix of the two.")
+                f"Each player is priced with his league's usual mix of the two. Most winter deals the model learns from are in Brazil and MLS, "
+                f"before their season starts.\n\n"
+                f"In January the price is a weaker guide: on the 265 January deals of 2025 and 2026 the typical miss was 88%, against 55% in summer.")
 
 # ---------------------------------------------------------------- 3. how often it's right
 with tab_check:
@@ -329,8 +331,8 @@ with tab_check:
     st.markdown(f"""
 **Where I lose, said plainly.** Over all fees, Transfermarkt's value at the time of the move misses less than my price
 ({tmv['miss']:.0f}% against {mine['miss']:.0f}%); my price was closer in {n_win} of the {len(ww)} windows. Their value moves with the
-news around a player. When I know the buyer too, my
-price misses less than their value ({told['miss']:.0f}% against {tmv['miss']:.0f}%).
+news around a player. When I know the buyer too, the
+two miss about the same ({told['miss']:.1f}% for my price, {tmv['miss']:.1f}% for their value).
 """ + (f"""
 The model before this one, which learned from market values, missed by {old['miss']:.0f}% on the same fees.
 """ if old else ""))
@@ -355,7 +357,7 @@ The model before this one, which learned from market values, missed by {old['mis
 # ---------------------------------------------------------------- 4. method and limits
 with tab_method:
     st.markdown(f"""
-**One model, trained on fees.** {market['moves']:,} permanent transfers with a reported fee, from 2020 to
+**One model, trained on fees.** {market['moves']:,} permanent transfers with a reported fee (loans made permanent included), from 2020 to
 {pd.Timestamp(market['trained_until']).strftime('%B %Y')}. For each one the model sees the player and the two clubs as they
 were before the deal, and learns what was paid. Recent deals weigh more.
 
@@ -393,6 +395,7 @@ to date without those values, and because on the same fees it misses less ({mine
 - **A name ahead of the football.** A young player everyone talks about is priced like one, even on few games: the market
   does pay for that.
 - **Few minutes this season** ({market['few']:,} players, marked on their card): priced with last season's games too.
+- **January.** Deals made in mid-season are harder to price: see "Summer or winter".
 - **Injuries, character, the agent.** That's what video and a phone call are for.
 - **Defenders and goalkeepers**: event data sees less of what they do. I say so every time.
 
